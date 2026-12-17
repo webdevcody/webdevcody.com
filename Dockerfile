@@ -35,9 +35,6 @@ COPY --from=builder --chown=nodejs-user:nodejs /app/.output ./.output
 COPY --from=deps --chown=nodejs-user:nodejs /app/node_modules ./node_modules
 COPY --from=builder --chown=nodejs-user:nodejs /app/package.json ./package.json
 COPY --from=builder --chown=nodejs-user:nodejs /app/package-lock.json ./package-lock.json
-COPY --from=builder --chown=nodejs-user:nodejs /app/drizzle.config.ts ./drizzle.config.ts
-COPY --from=builder --chown=nodejs-user:nodejs /app/drizzle ./drizzle
-COPY --from=builder --chown=nodejs-user:nodejs /app/src/db ./src/db
 
 USER nodejs-user
 
