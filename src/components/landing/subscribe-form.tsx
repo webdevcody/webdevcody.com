@@ -57,7 +57,7 @@ export function SubscribeForm() {
         Email address
       </label>
       <input
-        className="flex-1 rounded-full border border-border bg-background px-4 py-2.5 text-sm text-foreground outline-none ring-offset-background placeholder:text-muted-foreground/70 transition-colors focus-visible:border-accent/60 focus-visible:ring-2 focus-visible:ring-accent/30"
+        className="flex-1 rounded-full border border-border bg-background px-4 py-2.5 text-sm text-foreground outline-hidden ring-offset-background placeholder:text-muted-foreground/70 transition-colors focus-visible:border-accent/60 focus-visible:ring-2 focus-visible:ring-accent/30"
         id="email"
         name="email"
         type="email"

@@ -67,7 +67,7 @@ function ContactPage() {
                 transition={{ duration: 0.4, delay: index * 0.06 }}
                 className="group relative flex items-start gap-4 rounded-2xl border border-border bg-card p-6 transition-all hover:border-accent/60 hover:-translate-y-0.5"
               >
-                <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-xl border border-border bg-muted text-muted-foreground transition-colors group-hover:text-accent">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-border bg-muted text-muted-foreground transition-colors group-hover:text-accent">
                   <Icon className="h-5 w-5" />
                 </div>
                 <div className="flex-1">

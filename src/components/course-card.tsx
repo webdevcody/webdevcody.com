@@ -83,7 +83,7 @@ export function CourseCard({
               onError={() => setImageFailed(true)}
             />
           ) : (
-            <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-accent/30 via-accent/10 to-transparent">
+            <div className="flex h-full w-full items-center justify-center bg-linear-to-br from-accent/30 via-accent/10 to-transparent">
               <span className="font-heading text-7xl font-semibold tracking-tight text-accent/80">
                 {initial}
               </span>
@@ -105,7 +105,7 @@ export function CourseCard({
       )}
       aria-label={ariaLabel}
     >
-      <div className="relative aspect-video w-full flex-shrink-0 overflow-hidden rounded-lg border border-border bg-muted sm:h-32 sm:w-56">
+      <div className="relative aspect-video w-full shrink-0 overflow-hidden rounded-lg border border-border bg-muted sm:h-32 sm:w-56">
         {showImage ? (
           <Image
             src={course.image!}
@@ -116,7 +116,7 @@ export function CourseCard({
             onError={() => setImageFailed(true)}
           />
         ) : (
-          <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-accent/30 via-accent/10 to-transparent">
+          <div className="flex h-full w-full items-center justify-center bg-linear-to-br from-accent/30 via-accent/10 to-transparent">
             <span className="font-heading text-5xl font-semibold tracking-tight text-accent/80">
               {initial}
             </span>
@@ -129,7 +129,7 @@ export function CourseCard({
             {course.title}
           </h3>
           <ArrowUpRight
-            className="h-5 w-5 flex-shrink-0 text-muted-foreground transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent"
+            className="h-5 w-5 shrink-0 text-muted-foreground transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent"
             aria-hidden="true"
           />
         </div>

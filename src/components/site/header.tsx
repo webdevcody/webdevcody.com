@@ -21,7 +21,7 @@ export default function Header() {
   }));
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-border/60 bg-background/80 backdrop-blur-xl supports-[backdrop-filter]:bg-background/70">
+    <header className="sticky top-0 z-50 w-full border-b border-border/60 bg-background/80 backdrop-blur-xl supports-backdrop-filter:bg-background/70">
       <div className="container mx-auto flex h-16 items-center justify-between px-6">
         <Link
           href="/"

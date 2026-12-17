@@ -39,7 +39,7 @@ export function ProjectCard({ project, className, href }: ProjectCardProps) {
       )}
       aria-label={`${project.title} — ${project.tagline}${isInternal ? "" : " (opens in new tab)"}`}
     >
-      <div className="relative aspect-[16/10] w-full overflow-hidden bg-muted">
+      <div className="relative aspect-16/10 w-full overflow-hidden bg-muted">
         {showImage ? (
           <Image
             src={project.image!}
@@ -50,16 +50,16 @@ export function ProjectCard({ project, className, href }: ProjectCardProps) {
             onError={() => setImageFailed(true)}
           />
         ) : (
-          <div className="relative flex h-full w-full items-center justify-center bg-gradient-to-br from-accent/30 via-accent/10 to-transparent">
+          <div className="relative flex h-full w-full items-center justify-center bg-linear-to-br from-accent/30 via-accent/10 to-transparent">
             <div className="absolute inset-0 dot-backdrop opacity-50" />
             <span className="relative font-heading text-7xl font-semibold tracking-tight text-accent/80">
               {initial}
             </span>
           </div>
         )}
-        <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-card to-transparent" />
+        <div className="absolute inset-x-0 bottom-0 h-20 bg-linear-to-t from-card to-transparent" />
         {project.status ? (
-          <span className="absolute left-4 top-4 rounded-full border border-border bg-background/80 px-2.5 py-1 text-[11px] font-medium uppercase tracking-wider text-muted-foreground backdrop-blur">
+          <span className="absolute left-4 top-4 rounded-full border border-border bg-background/80 px-2.5 py-1 text-[11px] font-medium uppercase tracking-wider text-muted-foreground backdrop-blur-sm">
             {project.status}
           </span>
         ) : null}
@@ -71,7 +71,7 @@ export function ProjectCard({ project, className, href }: ProjectCardProps) {
             {project.title}
           </h3>
           <ArrowUpRight
-            className="h-5 w-5 flex-shrink-0 text-muted-foreground transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent"
+            className="h-5 w-5 shrink-0 text-muted-foreground transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent"
             aria-hidden="true"
           />
         </div>

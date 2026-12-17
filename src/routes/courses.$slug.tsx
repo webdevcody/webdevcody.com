@@ -88,11 +88,11 @@ function CourseDetailPage() {
           </div>
         </div>
 
-        <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-border bg-muted">
+        <div className="relative aspect-4/3 w-full overflow-hidden rounded-2xl border border-border bg-muted">
           {course.heroImage ? (
             <Image src={course.heroImage} alt={course.title} fill priority />
           ) : (
-            <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-accent/30 via-accent/10 to-transparent">
+            <div className="flex h-full w-full items-center justify-center bg-linear-to-br from-accent/30 via-accent/10 to-transparent">
               <span className="font-heading text-8xl font-semibold tracking-tight text-accent/80">
                 {course.shortTitle.charAt(0)}
               </span>
@@ -106,7 +106,7 @@ function CourseDetailPage() {
           {course.stats.map((stat) => (
             <div
               key={stat.label}
-              className="flex flex-col gap-1 border-border sm:[&:not(:last-child)]:border-r sm:pr-8"
+              className="flex flex-col gap-1 border-border sm:not-last:border-r sm:pr-8"
             >
               <span className="font-heading text-3xl font-semibold text-foreground sm:text-4xl">
                 {stat.value}
@@ -135,7 +135,7 @@ function CourseDetailPage() {
                 >
                   <CheckCircle2
                     size={20}
-                    className="mt-0.5 flex-shrink-0 text-accent"
+                    className="mt-0.5 shrink-0 text-accent"
                     aria-hidden="true"
                   />
                   <span>{highlight}</span>
@@ -186,7 +186,7 @@ function CourseDetailPage() {
                   {item.question}
                   <span
                     aria-hidden="true"
-                    className="flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full border border-border text-muted-foreground transition-transform group-open:rotate-45"
+                    className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-border text-muted-foreground transition-transform group-open:rotate-45"
                   >
                     +
                   </span>

@@ -22,7 +22,7 @@ export function Avatar({
       )}
       style={{ width: size, height: size, maxWidth: "100%" }}
     >
-      <div className="absolute inset-0 bg-gradient-to-br from-accent/20 via-transparent to-transparent" />
+      <div className="absolute inset-0 bg-linear-to-br from-accent/20 via-transparent to-transparent" />
       <Image
         src={src}
         alt={alt}
