@@ -4,7 +4,7 @@ import FeaturedCourses from "@/components/landing/featured-courses";
 import FeaturedProducts from "@/components/landing/featured-products";
 import HeroSection from "@/components/landing/hero-section";
 import LatestVideo from "@/components/landing/latest-video";
-import NewsletterSection from "@/components/landing/newsletter-section";
+import NewsletterCTA from "@/components/landing/newsletter-cta";
 import VideoSuggestionCTA from "@/components/landing/video-suggestion-cta";
 
 export const Route = createFileRoute("/")({
@@ -15,7 +15,7 @@ function Home() {
   return (
     <div className="flex flex-col">
       <HeroSection />
-      <NewsletterSection />
+      <NewsletterCTA />
       <FeaturedProducts />
       <FeaturedCourses />
       <LatestVideo />

@@ -12,11 +12,9 @@ FROM deps AS builder
 COPY . .
 
 # Public Vite values are baked into the client bundle at build time.
-ARG PUBLIC_RECAPTCHA_SITE_KEY
 ARG VITE_IS_LOCAL
 
-RUN VITE_RECAPTCHA_SITE_KEY="$PUBLIC_RECAPTCHA_SITE_KEY" \
-  VITE_IS_LOCAL="$VITE_IS_LOCAL" \
+RUN VITE_IS_LOCAL="$VITE_IS_LOCAL" \
   npm run build
 
 FROM base AS runner
